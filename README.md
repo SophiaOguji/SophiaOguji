@@ -1,13 +1,13 @@
-** Hi there!, I'm Sophia Oguji**
+Hi there!, I'm Sophia Oguji
 
-🚀 **Data Analyst | Virtual Executive Assistant | Backend Developer | Machine Learning Engineer
-**
+🚀 Data Analyst | Virtual Executive Assistant | Backend Developer | Machine Learning Engineer
+
 
 I'm a versatile technology professional passionate about using data, technology, and innovation to solve real-world problems. I combine analytical thinking, administrative excellence, software development, and intelligent automation to create efficient, scalable, and impactful solutions.
 
 I believe technology should do more than solve problems — it should create opportunities, improve productivity, and drive meaningful results.
 
-🌟 **Areas of Expertise **
+🌟 Areas of Expertise 
 
 I'm a multidisciplinary professional with interests and expertise across four major fields:
 
