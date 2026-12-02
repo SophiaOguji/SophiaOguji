@@ -21,7 +21,7 @@ I'm a multidisciplinary professional with interests and expertise across four ma
 
 I'm committed to continuous learning, professional growth, and building solutions that make a difference.
 
-💡** WHAT I DO**
+💡WHAT I DO
 
 📊 1. Data Analyst
 
